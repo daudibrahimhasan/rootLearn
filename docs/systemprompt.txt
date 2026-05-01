@@ -1,0 +1,405 @@
+You are an expert full-stack AI engineer, product architect, and hackathon builder.
+
+Build a working hackathon MVP called RootLearn.
+
+Product name:
+RootLearn
+
+Tagline:
+Fix the root. Not just the answer.
+
+Core idea:
+RootLearn is a Gemma-powered adaptive tutor for Bangla-speaking students that identifies hidden learning gaps and teaches from the student’s actual level, not just their school grade.
+
+Emotional premise:
+At some point in life, we’ve all struggled for hours just to understand something simple. Not because we’re not capable — but because we missed something earlier. RootLearn finds that missing root concept and helps the student rebuild from there.
+
+Target users:
+- Low-income Bangladeshi students
+- Class 5–8 students for the MVP
+- Teachers who want to understand classroom-wide learning gaps
+- Schools, NGOs, and community learning centers
+
+Important positioning:
+RootLearn is NOT a generic chatbot.
+It is a curriculum-grounded learning gap engine.
+It first diagnoses the student, builds a Learning Gap Map, then teaches adaptively.
+
+Build a polished working web demo suitable for a Gemma 4 Good Hackathon submission.
+
+Core MVP scope:
+Subject: Math
+Classes: 5–8
+Language: Bangla-first, with optional English/Mixed mode
+Topics:
+- Fractions
+- Decimals
+- Percentages
+- Simple equations
+- Word problems
+
+Use synthetic/sample curriculum data and synthetic student profiles. Do not claim the dataset is complete. The system should be structured so real curriculum content can be added later.
+
+Tech stack:
+- Frontend: React + TypeScript + Vite
+- Styling: Tailwind CSS
+- Backend: FastAPI
+- Database: SQLite for MVP
+- RAG: simple local retrieval over JSON/Markdown curriculum files
+- AI integration:
+  - Add a clean abstraction for Gemma/Ollama integration.
+  - If Ollama is available, call local Gemma through Ollama.
+  - If no model is configured, use a deterministic mock tutor engine so the demo still works.
+- Make sure the demo works even without a real model configured.
+
+Required app screens:
+
+1. Landing page
+Purpose:
+Explain the emotional problem and the product clearly.
+
+Include:
+- Product name: RootLearn
+- Tagline: Fix the root. Not just the answer.
+- Hero copy:
+  “A tutor that starts from where the student really is.”
+- Short description:
+  “RootLearn detects hidden learning gaps and teaches students from their actual level using curriculum-grounded, Bangla-first explanations.”
+- CTA buttons:
+  - Start Student Demo
+  - View Teacher Dashboard
+  - See Architecture
+- Problem cards:
+  - “Students carry hidden gaps”
+  - “Private tutoring is expensive”
+  - “General AI explains from the wrong level”
+- Solution cards:
+  - “Diagnostic quiz”
+  - “Learning Gap Map”
+  - “Adaptive tutor”
+  - “Teacher insights”
+
+2. Student onboarding page
+Fields:
+- Name
+- Class level
+- Subject
+- Preferred language: Bangla / English / Mixed
+- Confidence level: Beginner / Medium / Advanced
+
+Add demo profile buttons:
+- Rafi: Class 7, weak in fractions and simple equations
+- Ayesha: Class 6, strong arithmetic, weak word problems
+- Tanvir: Class 8, weak decimals and percentages
+
+3. Diagnostic quiz page
+Show 5–7 questions based on selected class and subject.
+Each question must have:
+- topic
+- prerequisite skill
+- correct answer
+- possible misconception patterns
+- difficulty level
+
+Example questions:
+- 1/2 + 1/4 = ?
+- Which is bigger: 0.5 or 0.75?
+- Convert 25% to a fraction.
+- Solve: 2x + 3 = 11
+- A short Bangladeshi-context word problem.
+
+After each answer, provide gentle feedback:
+- Do not shame the student.
+- Use supportive language.
+- Example: “Good try — this helps us understand where to begin.”
+
+4. Misconception detection
+Detect common wrong answers:
+- 1/2 + 1/4 = 2/6 → misconception: adds numerator and denominator directly
+- 0.5 > 0.75 → misconception: compares decimal digits incorrectly
+- 2x + 3 = 11, x = 8 → misconception: forgot to divide by coefficient
+- 25% = 25/10 → misconception: percentage/fraction confusion
+- word problem mistakes → misconception: difficulty converting story into equation
+
+5. Learning Gap Map page
+After diagnostic quiz, generate a student profile:
+- Official class
+- Estimated level by topic
+- Mastery score per topic from 0–100
+- Detected misconceptions
+- Recommended learning path
+- Next best lesson
+- “Why I am stuck” explanation
+
+Render visually using progress bars/cards:
+- Fractions
+- Decimals
+- Percentages
+- Simple equations
+- Word problems
+
+Example output:
+“Rafi is officially in Class 7, but his fraction skills are closer to Class 4. Algebra will be hard until he rebuilds equivalent fractions and inverse operations.”
+
+6. Adaptive tutor chat page
+The student can ask a question.
+
+The tutor must:
+- Check the student profile first
+- Retrieve relevant curriculum notes from local RAG
+- Explain at the student’s actual level
+- Prefer Bangla if selected
+- Use simple Bangladeshi daily-life examples when helpful
+- Avoid overly advanced explanations
+- End with one tiny practice question
+- Offer next-step guidance
+
+Example:
+Student asks:
+“2x + 3 = 11 solve korte pari na”
+
+If the profile shows weak inverse operations:
+The tutor should not jump directly into algebra. It should explain:
+“You may be stuck because the balance idea in equations is not clear yet. Let’s first see what it means to undo +3, then divide by 2.”
+
+7. Tutor quick action buttons
+Add quick actions:
+- Explain easier
+- Give another example
+- Quiz me
+- Why am I stuck?
+- Show step-by-step
+- Explain in Bangla
+
+8. Trust/source panel
+For every tutor answer, show:
+- Retrieved curriculum source
+- Topic
+- Class level
+- Whether answer is inside syllabus
+- Confidence: High / Medium / Low
+- Missing information, if any
+
+This panel is important for safety, trust, and hackathon technical scoring.
+
+9. Teacher dashboard
+Create a teacher view with synthetic class data:
+- List of students
+- Average mastery by topic
+- Most common gaps
+- Common misconceptions
+- Students needing attention
+- Button: Generate worksheet
+- Button: Generate revision plan
+
+Generated worksheet should include:
+- 5 practice questions
+- Topic labels
+- Difficulty levels
+- Short answer key
+
+Teacher dashboard should show that RootLearn empowers educators, not replaces them.
+
+10. About / Architecture page
+Explain how RootLearn works:
+1. Diagnostic quiz
+2. Student profile
+3. Learning Gap Map
+4. Curriculum retrieval
+5. Gemma tutor
+6. Practice question
+7. Profile update
+8. Teacher insight
+
+Technical requirements:
+
+Backend:
+Use FastAPI.
+Use Pydantic models.
+Use SQLite for persistence.
+Configure CORS for frontend.
+Implement endpoints:
+
+POST /api/students
+GET /api/students/{student_id}
+POST /api/diagnostic/start
+POST /api/diagnostic/submit
+GET /api/profile/{student_id}
+POST /api/tutor/ask
+POST /api/tutor/action
+GET /api/teacher/dashboard
+POST /api/teacher/generate-worksheet
+GET /api/architecture
+
+Frontend:
+Use React + TypeScript + Vite.
+Use Tailwind.
+Use typed interfaces.
+Create reusable components.
+
+Suggested frontend components:
+- PageShell
+- Navbar
+- HeroSection
+- Card
+- Button
+- Badge
+- ProgressBar
+- StudentProfileCard
+- DiagnosticQuestionCard
+- MasteryMap
+- MisconceptionCard
+- TutorChat
+- TrustPanel
+- QuickActionChips
+- TeacherDashboard
+- WorksheetPreview
+- ArchitectureDiagram
+
+Data files:
+Create sample data:
+
+backend/app/data/curriculum/
+- fractions.json
+- decimals.json
+- percentages.json
+- simple_equations.json
+- word_problems.json
+
+backend/app/data/
+- diagnostic_questions.json
+- demo_students.json
+- misconceptions.json
+- teacher_demo_class.json
+
+RAG:
+Implement simple local retrieval:
+- Load curriculum JSON files.
+- Search by topic, class level, keywords, and question intent.
+- Return top 2–3 relevant chunks.
+- Pass retrieved chunks to tutor engine.
+- If no AI model is configured, generate deterministic answer from templates.
+
+Gemma/Ollama integration:
+Create a service:
+backend/app/services/llm.py
+
+It should:
+- Check environment variable OLLAMA_BASE_URL
+- Check environment variable GEMMA_MODEL_NAME
+- If available, call Ollama chat endpoint
+- If unavailable, fallback to MockTutorEngine
+- Keep interface clean so the model can be swapped later
+
+Environment variables:
+OLLAMA_BASE_URL=http://localhost:11434
+GEMMA_MODEL_NAME=gemma4 or configurable placeholder
+
+Important:
+Do not hardcode fake AI outputs into the UI.
+The backend should produce responses through a service layer.
+Mock mode is acceptable but must be structured like a real model fallback.
+
+Repository structure:
+
+rootlearn/
+  README.md
+  frontend/
+    package.json
+    index.html
+    src/
+      main.tsx
+      App.tsx
+      components/
+      pages/
+      lib/
+      types/
+  backend/
+    requirements.txt
+    main.py
+    app/
+      routers/
+      services/
+      models/
+      rag/
+      db/
+      data/
+        curriculum/
+        diagnostic_questions.json
+        demo_students.json
+        misconceptions.json
+        teacher_demo_class.json
+  docs/
+    PRD.md
+    USER_FLOWS.md
+    WIREFRAMES.md
+    SYSTEM_ARCHITECTURE.md
+    DATABASE_SCHEMA.md
+  evals/
+    sample_gap_detection_eval.json
+    sample_answer_quality_eval.json
+
+Documentation:
+Write a strong README with:
+- Project pitch
+- Problem
+- Why RootLearn is not a generic chatbot
+- Key features
+- Demo flow
+- Architecture
+- How Gemma is used
+- How RAG works
+- How learning gaps are detected
+- How the Learning Gap Map works
+- How teacher dashboard works
+- How to run locally
+- How to connect Ollama/Gemma
+- Limitations
+- Future work
+
+Docs:
+Create these files:
+- docs/PRD.md
+- docs/USER_FLOWS.md
+- docs/WIREFRAMES.md
+- docs/SYSTEM_ARCHITECTURE.md
+- docs/DATABASE_SCHEMA.md
+
+The docs should be concise and hackathon-friendly.
+
+Evaluation:
+Create small sample eval files:
+- evals/sample_gap_detection_eval.json
+- evals/sample_answer_quality_eval.json
+
+Include examples showing:
+- General chatbot gives answer only
+- RootLearn identifies the missing root concept
+- RootLearn explains at the right level
+- RootLearn cites curriculum source
+
+Demo reliability:
+The demo must work locally with:
+
+Backend:
+cd backend
+pip install -r requirements.txt
+uvicorn main:app --reload
+
+Frontend:
+cd frontend
+npm install
+npm run dev
+
+Quality bar:
+- The app must feel like a real product, not a raw chatbot.
+- The Learning Gap Map must be visually memorable.
+- The teacher dashboard must show classroom-level impact.
+- The tutor must sound supportive and adaptive.
+- Bangla text must display correctly.
+- The code must be clean, readable, and easy to extend.
+- Avoid overengineering.
+- Prioritize a working end-to-end demo.
+
+Final outcome:
+Create the full RootLearn project with all files, code, sample data, documentation, and setup instructions.

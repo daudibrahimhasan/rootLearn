@@ -1,0 +1,313 @@
+You are a senior product designer and frontend engineer.
+
+Redesign the RootLearn frontend with a calm, modern, Zen-inspired aesthetic.
+
+Product:
+RootLearn is a Bangla-first adaptive tutor for students who struggle because they missed earlier concepts. It diagnoses hidden learning gaps, builds a Learning Gap Map, and teaches from the student’s real level.
+
+Core message:
+“Fix the root. Not just the answer.”
+
+Emotional tone:
+At some point, everyone has struggled for hours to understand something simple. RootLearn should feel like a patient, calm study companion that helps the learner feel safe, not judged.
+
+Design goal:
+The UI should feel calm, trustworthy, child-friendly, and focused. It should not feel like a corporate dashboard, exam software, or flashy AI chatbot. It should feel like a quiet tutor sitting beside the student.
+
+Aesthetic direction:
+- Zen minimalism
+- Soft whitespace
+- Warm off-white background
+- Gentle earth tones
+- Rounded cards
+- Calm progress visuals
+- Subtle shadows
+- Simple typography
+- Low visual noise
+- No neon gradients
+- No harsh red error states
+- Friendly but not childish
+- Human, warm, and focused
+
+Suggested color palette:
+- Background: #FAF7F0
+- Secondary background: #F8F5EF
+- Card background: #FFFFFF or #FFFDF8
+- Primary text: #24312B
+- Secondary text: #6B756D
+- Muted text: #8A9289
+- Primary accent: #7A9E7E
+- Soft green: #DDEBDD
+- Warm sand: #EFE3C8
+- Soft clay: #D9A88F
+- Gentle warning: #D88C5A
+- Success: #6FA578
+- Border: #E8E1D4
+
+Typography:
+- Use Inter for English.
+- Use Noto Sans Bengali or a good Bengali-compatible fallback for Bangla text.
+- Bangla text must be readable and comfortable.
+- Use generous line-height.
+- Use short readable line lengths.
+- Headings should be calm and clear, not oversized or aggressive.
+
+Layout principles:
+- Mobile-first responsive design.
+- Desktop layout should use centered content with max width.
+- Use cards and sections instead of dense tables.
+- Use soft dividers, not hard lines.
+- Use generous padding.
+- Avoid clutter.
+- Important actions should be obvious but gentle.
+- The app should look beautiful in a 3-minute hackathon video.
+
+Navigation:
+Create a simple top navigation:
+- RootLearn logo/name
+- Student Demo
+- Teacher Dashboard
+- Architecture
+- GitHub/demo placeholder link
+
+Pages to design:
+
+1. Landing page
+Purpose:
+Immediately communicate the emotional problem and the unique solution.
+
+Hero section:
+Title:
+“A tutor that starts from where the student really is.”
+
+Subtitle:
+“RootLearn detects hidden learning gaps and teaches students from their actual level with curriculum-grounded, Bangla-first explanations.”
+
+Primary CTA:
+“Start student demo”
+
+Secondary CTA:
+“View teacher dashboard”
+
+Add a small emotional line:
+“Sometimes the problem is not today’s lesson. It is a missing root from yesterday.”
+
+Problem cards:
+- “Hidden gaps”
+  Copy: “Students move to the next class while earlier concepts remain weak.”
+- “Wrong-level explanations”
+  Copy: “General AI often answers too broadly or too advanced.”
+- “No affordable tutor”
+  Copy: “Many students need personal help but cannot access private tutoring.”
+
+Solution cards:
+- Diagnostic quiz
+- Learning Gap Map
+- Adaptive tutor
+- Teacher insights
+
+2. Student onboarding page
+Design a peaceful form:
+- Name
+- Class
+- Subject
+- Language
+- Confidence level
+
+Add demo student cards:
+- Rafi
+- Ayesha
+- Tanvir
+
+Each card should show:
+- class
+- known struggle
+- small mastery preview
+- button: “Load profile”
+
+3. Diagnostic quiz page
+Make it feel non-threatening.
+Design:
+- One question per card
+- Progress indicator: “Question 2 of 6”
+- Large readable options
+- Supportive feedback
+- No harsh red for wrong answers
+- Use language like:
+  “Good try — this helps RootLearn understand where to begin.”
+
+After submission:
+- Show a gentle transition:
+  “Building your Learning Gap Map…”
+
+4. Learning Gap Map page
+This is the hero visual feature.
+Make it beautiful and memorable.
+
+Include:
+- Student name
+- Official class
+- Actual learning level summary
+- Mastery bars:
+  - Fractions
+  - Decimals
+  - Percentages
+  - Simple equations
+  - Word problems
+
+Use soft progress bars.
+Use badges:
+- Strong
+- Developing
+- Needs root review
+- Ready for next step
+
+Detected gaps section:
+Use calm cards:
+- “Adds numerator and denominator directly”
+- “Needs help with inverse operation”
+- “Difficulty turning story into equation”
+
+Recommended path:
+Render as a simple learning trail:
+1. Review equivalent fractions
+2. Practice decimal comparison
+3. Learn equation balance
+4. Try simple algebra again
+
+CTA:
+“Start learning from my level”
+
+Add a highlighted insight card:
+“RootLearn found that algebra is hard for Rafi because equation balance and fractions need review first.”
+
+5. Tutor chat page
+Do not make it look like a generic chatbot.
+
+Layout:
+Desktop:
+- Main chat area on the left
+- Right sidebar with:
+  - mini Learning Gap Map
+  - Trust/source panel
+  - next recommended lesson
+
+Mobile:
+- Chat first
+- Gap map and trust panel collapsed below
+
+Message style:
+- Tutor messages: soft white/cream card
+- Student messages: soft green card
+- Bangla text must be large and readable
+- Keep line length comfortable
+
+Quick action chips:
+- Explain easier
+- Give another example
+- Quiz me
+- Why am I stuck?
+- Step-by-step
+- Explain in Bangla
+
+Trust/source card:
+Small, calm, and visible:
+- Source: Class 6 Math Notes — Simple Equations
+- Topic: Equation balance
+- Inside syllabus: Yes
+- Confidence: Medium
+
+Input:
+- Large rounded input
+- Placeholder:
+  “Ask what you are stuck on…”
+
+6. Teacher dashboard
+Make it useful but not corporate-heavy.
+
+Sections:
+- Class overview
+- Average mastery by topic
+- Most common gaps
+- Students needing attention
+- Worksheet generator
+- Revision plan preview
+
+Use soft cards and simple progress visuals.
+Avoid dense admin-table feeling.
+Teacher should instantly see:
+“What does my class need help with?”
+
+Teacher dashboard copy:
+“RootLearn helps teachers see the roots of confusion across the class.”
+
+7. About / Architecture page
+Create a clean explainer:
+Title:
+“How RootLearn works”
+
+Use a six-step visual flow:
+1. Student answers diagnostic questions
+2. RootLearn detects misconceptions
+3. It builds a Learning Gap Map
+4. It retrieves curriculum notes
+5. Gemma explains from the student’s level
+6. Practice updates the profile
+
+Use simple icons if lucide-react is available.
+
+Component style:
+- Buttons: rounded-xl, soft hover, no harsh shadows
+- Cards: rounded-2xl, subtle border, soft shadow
+- Inputs: large, readable, rounded-xl
+- Badges: soft background, muted colors
+- Progress bars: rounded, gentle colors
+- Icons: lucide-react preferred
+- Animations: subtle fade/slide only
+- Avoid distracting movement
+
+Reusable components to create or refine:
+- Button
+- Card
+- Badge
+- ProgressBar
+- PageShell
+- SectionHeader
+- StudentProfileCard
+- MasteryMap
+- TrustPanel
+- QuickActionChips
+- DiagnosticCard
+- TeacherInsightCard
+- LearningTrail
+- ArchitectureFlow
+
+Accessibility:
+- Maintain readable contrast.
+- Large tap targets.
+- Good spacing.
+- Do not rely on color alone.
+- Make the design responsive.
+- Bangla text must not be cramped.
+
+Video-readiness:
+Optimize screens for hackathon recording.
+The following moments must look excellent:
+1. Landing page hero
+2. Diagnostic quiz
+3. Learning Gap Map reveal
+4. Tutor explaining “why the student is stuck”
+5. Teacher dashboard showing common gaps
+6. Architecture page
+
+Implementation:
+- Use Tailwind CSS.
+- Keep the existing app functionality.
+- Do not break backend API integration.
+- If data is missing, show graceful fallback states.
+- Keep code clean and componentized.
+- Do not add unnecessary libraries unless already available.
+- Make sure the app works on mobile and desktop.
+
+Final deliverable:
+Update the entire frontend UI to feel polished, calm, warm, and demo-ready while preserving all RootLearn functionality.

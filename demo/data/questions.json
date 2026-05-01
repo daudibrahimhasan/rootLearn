@@ -1,0 +1,47 @@
+[
+  {
+    "question_id": "q_frac_1",
+    "topic_id": "fractions",
+    "class_level": 4,
+    "question_text": "1/2 + 1/4 = ?",
+    "correct_answer": "3/4",
+    "misconception_answer": "2/6",
+    "misconception": "adds numerator and denominator directly"
+  },
+  {
+    "question_id": "q_dec_1",
+    "topic_id": "decimals",
+    "class_level": 5,
+    "question_text": "Which is bigger: 0.5 or 0.75?",
+    "correct_answer": "0.75",
+    "misconception_answer": "0.5",
+    "misconception": "compares decimal digits incorrectly"
+  },
+  {
+    "question_id": "q_eq_1",
+    "topic_id": "simple_equations",
+    "class_level": 6,
+    "question_text": "Solve: x + 5 = 12. What is x?",
+    "correct_answer": "7",
+    "misconception_answer": "17",
+    "misconception": "adds instead of using inverse operation"
+  },
+  {
+    "question_id": "q_alg_1",
+    "topic_id": "algebra",
+    "class_level": 7,
+    "question_text": "Solve: 2x + 3 = 11. What is x?",
+    "correct_answer": "4",
+    "misconception_answer": "8",
+    "misconception": "subtracts correctly but forgets to divide by coefficient"
+  },
+  {
+    "question_id": "q_word_1",
+    "topic_id": "word_problems",
+    "class_level": 7,
+    "question_text": "A number plus 5 equals 12. Write the value of the number.",
+    "correct_answer": "7",
+    "misconception_answer": "12",
+    "misconception": "does not identify the unknown number"
+  }
+]

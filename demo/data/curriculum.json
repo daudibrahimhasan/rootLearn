@@ -1,0 +1,52 @@
+[
+  {
+    "content_id": "c4_frac_001",
+    "class_level": 4,
+    "subject": "Math",
+    "topic_id": "fractions",
+    "title": "Equivalent Fractions and Addition",
+    "content_bn": "ভগ্নাংশ যোগ করার সময় denominator একই করতে হয়। 1/2 + 1/4 করতে হলে 1/2 কে 2/4 বানাতে হবে। তাই 2/4 + 1/4 = 3/4।",
+    "content_en": "To add fractions, make denominators the same first. 1/2 becomes 2/4, so 2/4 + 1/4 = 3/4.",
+    "source": "Demo Class 4 Math Notes"
+  },
+  {
+    "content_id": "c5_dec_001",
+    "class_level": 5,
+    "subject": "Math",
+    "topic_id": "decimals",
+    "title": "Comparing Decimals",
+    "content_bn": "Decimal তুলনা করার সময় দশমিকের পরের অঙ্কগুলো place value অনুযায়ী দেখতে হয়। 0.75 হলো 75/100 আর 0.5 হলো 50/100, তাই 0.75 বড়।",
+    "content_en": "Compare decimals by place value. 0.75 is 75/100 and 0.5 is 50/100, so 0.75 is larger.",
+    "source": "Demo Class 5 Math Notes"
+  },
+  {
+    "content_id": "c6_eq_001",
+    "class_level": 6,
+    "subject": "Math",
+    "topic_id": "simple_equations",
+    "title": "Solving Simple Equations",
+    "content_bn": "Equation solve করতে balance রাখতে হয়। দুই পাশে একই কাজ করলে equation ঠিক থাকে। x + 5 = 12 হলে দুই পাশ থেকে 5 বাদ দিলে x = 7।",
+    "content_en": "To solve an equation, keep balance. If x + 5 = 12, subtract 5 from both sides, so x = 7.",
+    "source": "Demo Class 6 Math Notes"
+  },
+  {
+    "content_id": "c7_alg_001",
+    "class_level": 7,
+    "subject": "Math",
+    "topic_id": "algebra",
+    "title": "Linear Equations with x",
+    "content_bn": "2x + 3 = 11 solve করতে আগে 3 বাদ দিতে হবে: 2x = 8। তারপর 2 দিয়ে ভাগ করলে x = 4।",
+    "content_en": "To solve 2x + 3 = 11, subtract 3 first: 2x = 8. Then divide by 2: x = 4.",
+    "source": "Demo Class 7 Math Notes"
+  },
+  {
+    "content_id": "c7_word_001",
+    "class_level": 7,
+    "subject": "Math",
+    "topic_id": "word_problems",
+    "title": "Turning Stories into Equations",
+    "content_bn": "Word problem solve করতে অজানা সংখ্যাকে x ধরা যায়। তারপর গল্পের তথ্য দিয়ে equation বানাতে হয়।",
+    "content_en": "In word problems, use x for the unknown number and build an equation from the story.",
+    "source": "Demo Class 7 Math Notes"
+  }
+]
